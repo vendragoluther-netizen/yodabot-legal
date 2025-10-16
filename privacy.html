@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoda Bot — Accept Terms</title>
+<style>
+body {
+font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+max-width: 800px;
+margin: 80px auto;
+padding: 0 20px;
+line-height: 1.7;
+color: #111;
+background-color: #fefefe;
+text-align: center;
+}
+h1 { color: #0a4d2d; font-size: 2.5em; margin-bottom: 0.2em; }
+p { margin: 20px 0; font-size: 1.1em; }
+button {
+background-color: #0a4d2d;
+color: white;
+border: none;
+padding: 12px 28px;
+margin: 10px;
+font-size: 1em;
+cursor: pointer;
+border-radius: 6px;
+transition: 0.2s;
+}
+button:hover { background-color: #077235; }
+button.deny { background-color: #aa2b2b; }
+button.deny:hover { background-color: #880000; }
+div.tos-box {
+text-align: left;
+margin: 20px 0;
+padding: 15px;
+border: 1px solid #ccc;
+max-height: 400px;
+overflow-y: scroll;
+background-color: #f9fff9;
+}
+</style>
+</head>
+<body>
+<h1>Yoda Bot — Terms of Service</h1>
+<p>Read, you must. Agree, you must, to use Yoda Bot.</p>
+<div class="tos-box">
+<h2>Effective Date: 10/15/25</h2>
+<p>Welcome, you do, to Yoda Bot! Use this bot, you may, only if these Terms you accept.</p>
+<ul>
+<li>Lawful, your use must be. Misuse, you shall not.</li>
+<li>Administrators, responsible they are, for configuring moderation settings.</li>
+<li>Service, provided it is “as is.” No guarantees, there are.</li>
+<li>Violate, you do, access terminated may be.</li>
+</ul>
+<p>For full details, see the <a href="terms_of_service.html">official Terms of Service</a>, you must.</p>
+</div>
+<div>
+<button onclick="agree()">Agree, I do</button>
+<button class="deny" onclick="deny()">Agree not, I do</button>
+</div>
+
+
+<script>
+function agree() {
+alert('Grateful, we are. Proceed, you may.');
+window.location.href = 'bot_dashboard.html'; // change to your bot page
+}
+function deny() {
+alert('Refuse, you do? Sent away, you will be.');
+window.location.href = '404.html'; // your 404 page
+}
+</script>
+</body>
+</html>
