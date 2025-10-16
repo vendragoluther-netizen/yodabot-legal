@@ -1,0 +1,113 @@
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yoda Bot — Accept Terms</title>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 24px;
+      line-height: 1.7;
+      color: #111;
+      background-color: #fefefe;
+      text-align: center;
+    }
+    h1 { color: #0a4d2d; font-size: 2.5em; margin-bottom: 0.2em; }
+    h2 { color: #0a4d2d; font-size: 1.5em; margin-top: 1.5em; }
+    p, li { font-size: 1.05em; margin: 12px 0; }
+    ul { margin-left: 25px; }
+    button {
+      background-color: #0a4d2d;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      margin: 10px;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: 0.2s;
+    }
+    button:hover { background-color: #077235; }
+    button.deny { background-color: #aa2b2b; }
+    button.deny:hover { background-color: #880000; }
+    div.tos-box {
+      text-align: left; 
+      margin: 20px 0; 
+      padding: 15px; 
+      border: 1px solid #ccc; 
+      max-height: 550px; 
+      overflow-y: scroll;
+      background-color: #f9fff9;
+    }
+    a { color: #0a4d2d; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1>Yoda Bot — Terms of Service</h1>
+  <p>Read carefully, you must. Agree, you must, to use Yoda Bot.</p>
+  
+  <div class="tos-box">
+    <h2>Effective Date: 10/15/25</h2>
+    <p>Welcome, you do, to Yoda Bot! By using this bot, accept these Terms, you must.</p>
+
+    <h2>1. Description of Service</h2>
+    <p>Yoda Bot is a moderation and utility bot. It helps communities stay safe and organized. Features include automated moderation, reporting, filtering, and other assistance tools.</p>
+
+    <h2>2. Eligibility</h2>
+    <p>Use Yoda Bot, you may, only if platform age requirements you meet and authority to accept these Terms you have.</p>
+
+    <h2>3. User Obligations</h2>
+    <ul>
+      <li>Lawful purposes only, your use must be.</li>
+      <li>Do not interfere with bot functionality, you shall not.</li>
+      <li>Inform your community, you must, about logging or moderation features.</li>
+      <li>Harassment, discrimination, or rights infringement, you shall not engage in.</li>
+    </ul>
+
+    <h2>4. Administrator Responsibilities</h2>
+    <p>Administrators configure bot moderation. Responsible for settings, they are. Communicate automated actions to members, you must.</p>
+
+    <h2>5. User Content</h2>
+    <p>User content may be processed for moderation. Stored or shared beyond necessary, it is not. Ownership remains with users.</p>
+
+    <h2>6. Data and Privacy</h2>
+    <p>Use of Yoda Bot also governed by our <a href="privacy_policy.html">Privacy Policy</a>. Operational data may be temporarily stored for reliability and performance.</p>
+
+    <h2>7. Service Availability</h2>
+    <p>No guarantee of uninterrupted service, we provide. Suspend or modify, we may, for updates or security.</p>
+
+    <h2>8. Intellectual Property</h2>
+    <p>Yoda Bot’s name, logo, and technology owned by developers. Copying, modifying, or redistributing without permission, you may not.</p>
+
+    <h2>9. Disclaimers and Limitation of Liability</h2>
+    <p>Provided “as is,” Yoda Bot is. Not liable for damages arising from use or inability to use, we are not.</p>
+
+    <h2>10. Indemnification</h2>
+    <p>Indemnify and hold harmless the developers, you must, from claims or damages arising from your use or violation of these Terms.</p>
+
+    <h2>11. Termination</h2>
+    <p>Violate these Terms, you do? Access terminated may be. Remove bot, you may, anytime.</p>
+
+    <h2>12. Changes to Terms</h2>
+    <p>Update we may. Continued use, you accept new Terms.</p>
+
+    <h2>13. Governing Law</h2>
+    <p>Laws of <strong>[INSERT JURISDICTION]</strong> govern these Terms. Disputes resolved in competent courts of that jurisdiction, they will be.</p>
+
+    <h2>14. Contact Information</h2>
+    <p>Questions or concerns, send to <strong>YodaBotLLC@gmail.com</strong>.</p>
+  </div>
+  
+  <div>
+    <button onclick="agree()">Agree, I do</button>
+    <button class="deny" onclick="deny()">Agree not, I do</button>
+  </div>
+
+  <script>
+    function agree() {
+      alert('Grateful, we are. Proceed, you may.');
+      window.location.href = 'bot_dashboard.html'; // change to your bot page
+    }
+    function deny() {
+      alert('Refuse, you do? Sent away, you will be.');
+      window.location.href = '404.html'; // your 404 page
